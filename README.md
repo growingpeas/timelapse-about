@@ -44,7 +44,7 @@ Made for sunsets, drifting clouds, a plant growing, a city at night, a 3D print 
 
 ## Availability
 
-[Framekeep on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.timelapse&referrer=utm_source%3Dgithub%26utm_campaign%3Dframekeep-about), Android 12 and later. Product page:
+[Framekeep on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.timelapse&referrer=utm_source%3Dgithub%26utm_campaign%3Dframekeep-about), Android 10 and later. Product page:
 [growingpeas.dev/framekeep](https://growingpeas.dev/framekeep/?utm_source=github&utm_campaign=framekeep-about). Privacy policy:
 [growingpeas.dev/framekeep/privacy](https://growingpeas.dev/framekeep/privacy).
 
