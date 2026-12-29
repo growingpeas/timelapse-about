@@ -8,6 +8,7 @@ Framekeep records time-lapses that run for hours and never lose the shot: every 
 
 - Takes one photo at the interval you choose, for as long as you need.
 - Keeps going with the screen off. A notification shows the photo count and a Stop button.
+- If the phone restarts or the battery dies, the photos already taken are still there. Recording stops before the storage is full.
 - Plays your time-lapse inside the app, with a scrubber to reach any photo.
 - Exports an MP4 video to your Movies folder, ready to share.
 
@@ -18,14 +19,13 @@ Many time-lapse apps only write the video at the end, so a long shot can vanish 
 ## Free
 
 - Six intervals, from 1 second to 1 minute
-- Sessions up to 2 hours
+- No time limit: record for days
 - Recovery of interrupted sessions
 - Tap to focus and a start timer up to 15 minutes
 - In-app preview, and export up to 1080p at 30 fps
 
 ## Pro, a one-time unlock
 
-- No time limit: record for days
 - Exposure, focus and white balance lock, so the light stays steady from the first photo to the last
 - Manual ISO, shutter speed, focus distance and white balance presets, wherever your camera allows them
 - Day to night smoothing: auto exposure that moves a third of a stop at most per photo, for sunsets without jumps
